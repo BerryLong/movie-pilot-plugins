@@ -1,0 +1,11 @@
+{
+  "id": "identifyunseeded",
+  "name": "未做种文件识别",
+  "version": "1.0.0",
+  "author": "YourName",
+  "description": "扫描本地媒体库，识别出那些下载后已删除任务、不在做种中的文件",
+  "icon": "🔍",
+  "readme": {
+    "zh-CN": "README.md"
+  }
+}
